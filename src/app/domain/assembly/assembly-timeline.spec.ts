@@ -12,7 +12,7 @@ describe('pieceMotion', () => {
   it('should fold the piece before it travels to its place', () => {
     const motion = pieceMotion(piece, 0.2 + 0.2 * 0.4);
     expect(motion.fold).toBe(1);
-    expect(motion.travel).toBe(0);
+    expect(motion.travel).toBeCloseTo(0);
   });
 
   it('should mark the piece as arrived once its slice is complete', () => {

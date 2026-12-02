@@ -94,6 +94,9 @@
         "staticFilePath": "dist/papikapi-studio/browser",
         "spa": true
       }
+    },
+    "test": {
+      "executor": "@angular/build:unit-test"
     }
   }
 }
